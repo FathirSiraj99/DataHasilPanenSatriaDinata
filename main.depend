@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1767262735 source:d:\data hasil panen\main\main.cpp
+	<iostream>
+	"panen.h"
+
+1767262376 d:\data hasil panen\main\panen.h
+	<string>
+
+1767262376 source:d:\data hasil panen\main\panen.cpp
+	"panen.h"
+	<iostream>
+
